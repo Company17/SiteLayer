@@ -1,23 +1,17 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { StoreProvider } from "@/lib/store";
-import Nav from "@/components/Nav";
 
 export const metadata: Metadata = {
-  title: "SiteLayer — construction management",
-  description: "Drawing review, change capture and change-order pricing in one place.",
+  title: "SiteLayer — estimating and proposals for subcontractors",
+  description: "Send us the drawings, get back a costed, scheduled proposal with every markup and margin visible.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
       <body>
-        <StoreProvider>
-          <div className="flex min-h-screen">
-            <Nav />
-            <main className="flex-1 min-w-0">{children}</main>
-          </div>
-        </StoreProvider>
+        <StoreProvider>{children}</StoreProvider>
       </body>
     </html>
   );

@@ -47,3 +47,6 @@ docs/                work plan, competitor innovation list, architecture
 - `docs/WORK_PLAN.md` — phases, deadlines and deliverables through beta launch
 - `docs/COMPETITOR_INNOVATIONS.md` — what Procore, Autodesk Construction Cloud/Aconex, Viewpoint Vista and Trimble ProjectSight should do, and how SiteLayer does it
 - `docs/ARCHITECTURE.md` — current build and the path to multi-user production
+
+## SiteLayer Estimate
+Estimating and proposals for subcontractors: `/estimates`. Marketing site: `/`. See [docs/ESTIMATING.md](docs/ESTIMATING.md).

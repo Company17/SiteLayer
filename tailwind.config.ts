@@ -16,6 +16,7 @@ const config: Config = {
       },
       fontFamily: {
         sans: ["var(--font-sans)"],
+        display: ["Archivo", "var(--font-sans)"],
       },
     },
   },
